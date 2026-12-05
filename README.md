@@ -6,7 +6,7 @@
 
 Kitty is a fast, open source, GPU accelerated terminal emulator built for Linux, macOS, and BSD. Created by Kovid Goyal and written mostly in C and Python, it offloads rendering to the GPU via OpenGL for low latency and smooth performance. 
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/kitty )
 
 # Metadata
 
